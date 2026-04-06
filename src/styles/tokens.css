@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* Surfaces */
+  --bg: #f6fafe;
+  --surface-low: #eef4fa;
+  --surface-high: #e1e9f0;
+  --surface-highest: #d9e4ec;
+  --card-bg: #ffffff;
+
+  /* Text */
+  --on-bg: #2a343a;
+  --on-surface: #2a343a;
+  --on-surface-variant: #566167;
+  --outline-variant: #a9b3bb;
+
+  /* Brand */
+  --primary: #4F8BC9;
+  --primary-dim: #3a6ea3;
+  --primary-container: #d7e3f1;
+  --on-primary: #ffffff;
+  --secondary: #006c56;
+  --error: #a83836;
+
+  /* Misc */
+  --transition: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --font-display: 'Public Sans', sans-serif;
+  --font-body: 'Sora', sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --shadow-ambient: 0px 20px 40px rgba(42, 52, 58, 0.06);
+}
+
+html.dark {
+  --bg: #020617;
+  --surface-low: #0f172a;
+  --surface-high: #334155;
+  --surface-highest: #475569;
+  --card-bg: #162032;
+  --on-bg: #f8fafc;
+  --on-surface: #f8fafc;
+  --on-surface-variant: #94a3b8;
+  --outline-variant: #334155;
+  --primary: #3576d3;
+  --primary-dim: #2563b8;
+  --primary-container: rgba(53, 118, 211, 0.15);
+  --secondary: #3576d3;
+  --error: #f43f5e;
+  --shadow-ambient: 0px 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--on-bg);
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--transition), color var(--transition);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; } to { opacity: 1; }
+}
